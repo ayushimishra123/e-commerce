@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online shopping app - E-Commerce Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar" style="position:sticky; top:0; z-index:1000; background:#222; padding:15px 30px; font-family:'Segoe UI', Arial, sans-serif; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+  <div class="nav-container" style="display:flex; justify-content:space-between; align-items:center; max-width:1200px; margin:auto;">
+    
+    <!-- Logo -->
+    <h2 class="logo" style="color:#ff7e5f; margin: 20px;; font-size: 30px; font-weight:bold; letter-spacing:0.5px;">Online Shopping</h2>
+    
+    <!-- Navigation Links -->
+    <ul class="nav-links" style="list-style:none; display:flex; gap:25px; margin:0; padding:0;">
+      <li><a href="index.html" style="color:white; text-decoration:none; font-size:16px; transition:0.3s;">Home</a></li>
+      <li><a href="#products" style="color:white; text-decoration:none; font-size:16px; transition:0.3s;">Products</a></li>
+      <li><a href="#contact" style="color:white; text-decoration:none; font-size:16px; transition:0.3s;">Contact</a></li>
+      <li><a href="cart.html" style="color:white; text-decoration:none; font-size:16px; transition:0.3s;">Cart (<span id="cart-count">0</span>)</a></li>
+      <li><a href="login.html" style="color:white; text-decoration:none; font-size:16px; transition:0.3s;">Login</a></li>
+      <li><a href="register.html" style="color:white; text-decoration:none; font-size:16px; transition:0.3s;">Register</a></li>
+    </ul>
+
+    <!-- Search Bar -->
+    <div class="search-bar" style="display:flex; align-items:center; margin-left:20px;">
+      <input type="text" placeholder="🔍 Search products..." 
+             style="padding:8px 12px; border-radius:6px; border:none; outline:none; font-size:14px;">
+      <button style="background:#ff7e5f; color:white; border:none; padding:8px 12px; border-radius:6px; cursor:pointer; margin-left:5px; transition:0.3s;">Search</button>
+    </div>
+  </div>
+</nav>
+
+
+ <!-- Hero Section -->
+<header class="hero" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+            url('https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=1600') center/cover no-repeat; 
+            color: white; 
+            text-align: center; 
+            padding: 100px 20px; 
+            font-family: 'Segoe UI', Arial, sans-serif;">
+  
+  <h1 style="font-size:48px; margin-bottom:20px; letter-spacing:2px;">✨ Welcome to Online Shopping ✨</h1>
+  <p style="font-size:20px; max-width:600px; margin:auto; line-height:1.6;">
+    Best Products at Affordable Prices
+  </p>
+  <a href="#products" style="display:inline-block; margin-top:30px; padding:12px 25px; 
+            background:linear-gradient(135deg,#ff7e5f,#feb47b); 
+            color:white; text-decoration:none; border-radius:8px; font-size:16px; transition:0.3s;">
+    🛒 Shop Now
+  </a>
+</header>
+
+
+ <!-- Product Section -->
+<section id="products" class="products" style="padding:50px; background:#f9fafc; font-family:'Segoe UI', Arial, sans-serif;">
+  <h2 style="text-align:center; font-size:32px; margin-bottom:30px; color:#333;">✨Products✨</h2>
+  
+  <div class="product-grid" style="display:flex; justify-content:center; gap:25px; flex-wrap:wrap; max-width:1200px; margin:auto;">
+
+    <div class="card" style="background:#fff; padding:20px; width:250px; text-align:center; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1); transition:transform 0.3s, box-shadow 0.3s;">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300" alt="Watch" style="width:100%; border-radius:12px; margin-bottom:15px;">
+      <h3 style="color:#333;">⌚ Watch</h3>
+      <p style="color:#666;">₹999</p>
+      <button class="add-cart" style="background:linear-gradient(135deg,#ff7e5f,#feb47b); color:white; border:none; padding:10px 15px; border-radius:6px; cursor:pointer; margin:5px;">Add to Cart</button>
+      <a href="product.html?product=watch"><button style="background:#4a90e2; color:white; border:none; padding:10px 15px; border-radius:6px; cursor:pointer; margin:5px;">View Details</button></a>
+    </div>
+
+    <div class="card" style="background:#fff; padding:20px; width:250px; text-align:center; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1); transition:transform 0.3s, box-shadow 0.3s;">
+      <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300" alt="Headphones" style="width:100%; border-radius:12px; margin-bottom:15px;">
+      <h3 style="color:#333;">🎧 Headphones</h3>
+      <p style="color:#666;">₹1499</p>
+      <button class="add-cart" style="background:linear-gradient(135deg,#ff7e5f,#feb47b); color:white; border:none; padding:10px 15px; border-radius:6px; cursor:pointer; margin:5px;">Add to Cart</button>
+      <a href="product.html?product=headphones"><button style="background:#4a90e2; color:white; border:none; padding:10px 15px; border-radius:6px; cursor:pointer; margin:5px;">View Details</button></a>
+    </div>
+
+    <div class="card" style="background:#fff; padding:20px; width:250px; text-align:center; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1); transition:transform 0.3s, box-shadow 0.3s;">
+      <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=300" alt="Mobile" style="width:100%; border-radius:12px; margin-bottom:15px;">
+      <h3 style="color:#333;">📱 Mobile Phone</h3>
+      <p style="color:#666;">₹15999</p>
+      <button class="add-cart" style="background:linear-gradient(135deg,#ff7e5f,#feb47b); color:white; border:none; padding:10px 15px; border-radius:6px; cursor:pointer; margin:5px;">Add to Cart</button>
+      <a href="product.html?product=mobile"><button style="background:#4a90e2; color:white; border:none; padding:10px 15px; border-radius:6px; cursor:pointer; margin:5px;">View Details</button></a>
+    </div>
+
+    <div class="card" style="background:#fff; padding:20px; width:250px; text-align:center; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1); transition:transform 0.3s, box-shadow 0.3s;">
+      <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=300" alt="Laptop" style="width:100%; border-radius:12px; margin-bottom:15px;">
+      <h3 style="color:#333;">💻 Laptop</h3>
+      <p style="color:#666;">₹45999</p>
+      <button class="add-cart" style="background:linear-gradient(135deg,#ff7e5f,#feb47b); color:white; border:none; padding:10px 15px; border-radius:6px; cursor:pointer; margin:5px;">Add to Cart</button>
+      <a href="product.html?product=laptop"><button style="background:#4a90e2; color:white; border:none; padding:10px 15px; border-radius:6px; cursor:pointer; margin:5px;">View Details</button></a>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Contact Section -->
+<section id="contact" class="contact" style="max-width:600px; margin:50px auto; background:#fff; padding:40px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1); text-align:center; font-family:'Segoe UI', Arial, sans-serif;">
+  
+  <h2 style="color:#333; margin-bottom:20px;">📩 Contact Us</h2>
+  
+  <form action="/submit" method="POST" style="text-align:left;">
+    
+    <label for="name" style="font-weight:bold;">👤 Name:</label><br>
+    <input type="text" id="name" name="name" required 
+           style="width:100%; padding:12px; margin:10px 0; border:1px solid #ccc; border-radius:8px;"><br>
+    
+    <label for="email" style="font-weight:bold;">📧 Email:</label><br>
+    <input type="email" id="email" name="email" required 
+           style="width:100%; padding:12px; margin:10px 0; border:1px solid #ccc; border-radius:8px;"><br>
+    
+    <label for="message" style="font-weight:bold;">💬 Message:</label><br>
+    <textarea id="message" name="message" rows="5" 
+              style="width:100%; padding:12px; margin:10px 0; border:1px solid #ccc; border-radius:8px;"></textarea><br>
+    
+    <button type="submit" 
+            style="width:100%; padding:12px; background:linear-gradient(135deg,#ff7e5f,#feb47b); color:white; border:none; border-radius:8px; font-size:16px; cursor:pointer; transition:0.3s;">
+     Send Message
+    </button>
+  </form>
+</section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Online Shopping. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

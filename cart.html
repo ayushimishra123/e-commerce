@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Cart</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 30px;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+    table {
+      width: 70%;
+      margin: 0 auto 20px auto;
+      border-collapse: collapse;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 14px;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background: linear-gradient(135deg, #ff7e5f, #feb47b);
+      color: white;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    tr:nth-child(even) {
+      background: #f9fafc;
+    }
+    h2 {
+      margin-top: 20px;
+      color: #444;
+    }
+    button {
+      background: linear-gradient(135deg, #ff7e5f, #feb47b);
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ff7e5f;
+    }
+    a {
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🛒 My Cart</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Product</th>
+        <th>Price</th>
+      </tr>
+    </thead>
+    <tbody id="cart-items"></tbody>
+  </table>
+
+  <h2 id="total">Total: ₹0</h2>
+
+  <a href="/place-order">
+    <button>Proceed to Checkout</button>
+  </a>
+
+  <script>
+    // Retrieve cart from localStorage
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let cartItems = document.getElementById("cart-items");
+    let total = 0;
+
+    // Populate table rows
+    cart.forEach(item => {
+      let row = document.createElement("tr");
+      row.innerHTML = `
+        <td>${item.product}</td>
+        <td>${item.price}</td>
+      `;
+      cartItems.appendChild(row);
+
+      // Calculate total
+      total += Number(item.price.replace("₹", ""));
+    });
+
+    // Update total display
+    document.getElementById("total").innerText = "Total: ₹" + total;
+  </script>
+
+</body>
+</html>
